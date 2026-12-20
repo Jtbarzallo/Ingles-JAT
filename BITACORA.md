@@ -37,3 +37,5 @@
 - El reconocimiento de voz es el de Google del celular: necesita la app Google activa (o el inglés descargado para usar sin internet).
 - La voz del celular es de robot: por eso el último paso para películas es contenido real (entrenador de series).
 - El reconocimiento de voz convierte a texto, no mide la pronunciación fonema por fonema: se usa "si el celular entendió la palabra correcta" como prueba de pronunciación.
+
+**Compilación v1.0.1 (2026-12-20):** compiló a la primera en GitHub. Las 28 pruebas duras pasaron antes de crear el APK. APK final: 298 KB (súper liviano, con R8). Pendiente: prueba real en el Redmi Note 11 de Jorge (micrófono, voz, Gemini, canciones).
