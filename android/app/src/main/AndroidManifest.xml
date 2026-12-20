@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Actualizar la app desde GitHub -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <!-- Sin esto, en Android 11 o más nuevo la app no "ve" el reconocimiento de voz ni la voz de lectura -->
+    <queries>
+        <intent><action android:name="android.speech.RecognitionService" /></intent>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Inglés JAT"
+        android:hardwareAccelerated="true"
+        android:theme="@style/Tema">
+
+        <activity
+            android:name=".EscaleraActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".PracticarActivity" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait" />
+        <activity android:name=".MusicaActivity" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait" />
+        <activity android:name=".ProgresoActivity" android:exported="false" android:launchMode="singleTask" android:screenOrientation="portrait" android:windowSoftInputMode="stateAlwaysHidden|adjustResize" />
+        <activity android:name=".PeldanoActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".EjercicioActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".CancionActivity" android:exported="false" android:screenOrientation="portrait" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="ec.jat.ingles.archivos"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/rutas" />
+        </provider>
+    </application>
+</manifest>
