@@ -16,6 +16,9 @@ Revisar esta lista antes de cada cambio para no olvidar ninguna mejora.
 - [x] Respaldo en Descargas/Ingles JAT + recuperar al reinstalar.
 - [x] Actualizaciones desde GitHub Releases. Ícono sello de cera. Firma JanOceans.
 
+## Hechas (v1.0.x — 2026-12-20, arreglo)
+- [x] Micrófono: "No se pudo escuchar (código 5)" en el Redmi. Ahora usa primero el reconocedor de Google, espera un momento antes de abrir el micrófono y, si uno falla antes de hablar, prueba solo con el siguiente; recuerda el que funcionó.
+
 ## Pendientes (ideas de la lluvia de ideas, no aprobadas aún para v1)
 - [ ] Modo carro: todo por voz, sin mirar la pantalla.
 - [ ] Jefe del peldaño: mini-conversación final para subir.

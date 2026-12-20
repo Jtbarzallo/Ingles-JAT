@@ -39,3 +39,6 @@
 - El reconocimiento de voz convierte a texto, no mide la pronunciación fonema por fonema: se usa "si el celular entendió la palabra correcta" como prueba de pronunciación.
 
 **Compilación v1.0.1 (2026-12-20):** compiló a la primera en GitHub. Las 28 pruebas duras pasaron antes de crear el APK. APK final: 298 KB (súper liviano, con R8). Pendiente: prueba real en el Redmi Note 11 de Jorge (micrófono, voz, Gemini, canciones).
+
+
+**Arreglo micrófono — código 5 (2026-12-20):** Jorge probó en su Redmi Note 11: en ② Bloques y sombra salía "No se pudo escuchar (código 5)" (ERROR_CLIENT del reconocedor). Causas típicas en Xiaomi: el reconocedor por defecto es el de Xiaomi (no entiende inglés) y abrir el micrófono justo después de cerrar el anterior. Cambios en Voz.kt: 1) se buscan los reconocedores instalados y se usa primero el de Google; 2) pausa de 250 ms antes de abrir el micrófono; 3) si falla con código 5, 8, 11, 12 o 13 antes de que Jorge hable, prueba solo con el siguiente reconocedor; 4) se recuerda el que funcionó; 5) se ignoran avisos de reconocedores viejos; 6) se quitó EXTRA_ONLY_RETURN_LANGUAGE_PREFERENCE; 7) mensajes más claros (falta inglés sin conexión, app Google). Checklist: revisar MEJORAS → cambiar solo Voz.kt → pruebas duras en GitHub → APK → Jorge prueba en su celular.
