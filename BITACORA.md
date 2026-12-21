@@ -42,3 +42,7 @@
 
 
 **Arreglo micrófono — código 5 (2026-12-20):** Jorge probó en su Redmi Note 11: en ② Bloques y sombra salía "No se pudo escuchar (código 5)" (ERROR_CLIENT del reconocedor). Causas típicas en Xiaomi: el reconocedor por defecto es el de Xiaomi (no entiende inglés) y abrir el micrófono justo después de cerrar el anterior. Cambios en Voz.kt: 1) se buscan los reconocedores instalados y se usa primero el de Google; 2) pausa de 250 ms antes de abrir el micrófono; 3) si falla con código 5, 8, 11, 12 o 13 antes de que Jorge hable, prueba solo con el siguiente reconocedor; 4) se recuerda el que funcionó; 5) se ignoran avisos de reconocedores viejos; 6) se quitó EXTRA_ONLY_RETURN_LANGUAGE_PREFERENCE; 7) mensajes más claros (falta inglés sin conexión, app Google). Checklist: revisar MEJORAS → cambiar solo Voz.kt → pruebas duras en GitHub → APK → Jorge prueba en su celular.
+
+## 20 dic 2026 — 🔴 Ícono nuevo: sello de cera
+- Ícono cambiado al sello de cera de JAT (dibujado por código, liviano): cera gruesa con relieve, brillo y burbujas; símbolo de la app en metal cromado. Colores por tipo: rojo = música, verde oscuro = estudio, azul = trabajo, negro = herramientas.
+- Archivos: res/drawable/jat_sello_bg.xml, jat_sello_fg.xml, mipmap-anydpi-v26/jat_sello.xml y PNG por densidad (si es Android); .ico / favicon / sello.png según el programa. Los íconos viejos quedan sin usar.
