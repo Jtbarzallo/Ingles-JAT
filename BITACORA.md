@@ -1,5 +1,8 @@
 # Bitácora — Inglés JAT
 
+> 📌 **Regla fija de Jorge (24 dic 2026), para todas las aplicaciones:** estar siempre a la vanguardia.
+> En cada cambio: hacer lluvia de ideas, buscar mejoras en cualquier aspecto (no solo las que pide Jorge), avisarle y proponerle innovaciones. Lo propuesto se anota en la lista de mejoras y lo hecho, aquí.
+
 ## 2026-12-20 · v1.0 — primera versión
 
 **Qué pidió Jorge**
