@@ -26,3 +26,6 @@ Revisar esta lista antes de cada cambio para no olvidar ninguna mejora.
 - [ ] Velocidad que sube sola en los diálogos (hoy: botón "Lento").
 - [ ] Lista personal con las palabras que más falla.
 - [ ] Más peldaños y más pares parecidos.
+
+## En fila (aprobado por Jorge, 24 dic 2026)
+- [ ] 🗣️ Medir la pronunciación sonido por sonido y marcar qué sílaba sale mal, sin internet si se puede (hoy la voz solo se pasa a texto y no mide el acento).
